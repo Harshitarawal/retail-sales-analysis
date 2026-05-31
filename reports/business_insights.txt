@@ -1,0 +1,32 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║           RETAIL SALES BUSINESS INSIGHTS REPORT             ║
+╚══════════════════════════════════════════════════════════════╝
+
+1. REVENUE DRIVERS
+   • Top Category   : Electronics — leads all categories in revenue contribution.
+   • Top Product    : Laptop — highest individual product revenue.
+   • Top Region     : West — strongest geographic market.
+
+2. CHANNEL PERFORMANCE
+   • Mobile App is the dominant sales channel.
+   • Multi-channel strategy shows balanced spread across Online, In-Store, Mobile App.
+
+3. DISCOUNT IMPACT
+   • Average discount offered : 12.7%
+   • High discounts (15–20%) correlate with Electronics and Clothing categories.
+   • Recommendation: Cap discounts at 10% for high-margin products to protect margins.
+
+4. RETURN ANALYSIS
+   • Overall return rate : 7.80%
+   • Benchmark target   : <5% — current performance is ⚠️ above target.
+
+5. SEASONALITY
+   • Best performing month : Apr
+   • Q4 traditionally shows higher revenue — allocate more inventory for Oct–Dec.
+
+6. STRATEGIC RECOMMENDATIONS
+   ✔ Invest marketing budget in West region to sustain dominance.
+   ✔ Expand Electronics product line — highest revenue category.
+   ✔ Reduce return rates in Electronics through better product descriptions.
+   ✔ Promote UPI and digital payments with cashback incentives.
